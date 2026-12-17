@@ -147,3 +147,4 @@ textarea:focus, input:focus { border-color: var(--acc); }
 .tr-u.on, .tr-u:active { background: var(--card); }
 .tr-u b { flex: 1; }
 .ok-ic { color: var(--acc); }
+.ver { margin-top: 18px; text-align: center; color: var(--ink3); font-size: 12px; opacity: .8; }

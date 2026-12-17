@@ -1,5 +1,5 @@
-EG VAULT COLLAUDO – app per telefono (5.1.1)
+EG VAULT COLLAUDO – app per telefono (5.2.0)
 
 Carica TUTTI questi file nel repository eg-vault-collaudo su GitHub (Add file > Upload files > Commit changes),
-sopra quelli vecchi. Poi sui telefoni chiudi l'app del tutto e riaprila.
+sopra quelli vecchi. Dalla 5.2.0 i telefoni si aggiornano da soli quando riapri l'app.
 Nei file NON ci sono dati né chiavi: arrivano al telefono solo con il QR del PC.
