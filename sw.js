@@ -1,5 +1,5 @@
 // EG Vault Collaudo: l'app si apre anche senza rete (i dati li gestisce Firebase, anche offline)
-const CACHE = 'egvc-5.0.0-mxr7hrnj';
+const CACHE = 'egvc-5.1.1-mxrd1ton';
 const FILE = ['./', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest', 'icona-192.png', 'icona-512.png', 'icona-180.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())); });

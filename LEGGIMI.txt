@@ -1,11 +1,5 @@
-EG VAULT COLLAUDO – app per telefono (5.0.0)
+EG VAULT COLLAUDO – app per telefono (5.1.1)
 
-Questa cartella è l'app per i telefoni. Va pubblicata su GitHub Pages:
-1. Su github.com crea un repository pubblico chiamato  eg-vault-collaudo
-2. Carica TUTTI i file di questa cartella (Add file > Upload files), non la cartella stessa
-3. Settings > Pages > Source: "Deploy from a branch", Branch: main, cartella / (root) > Save
-4. Dopo un minuto l'app è su  https://TUONOME.github.io/eg-vault-collaudo/
-5. Copia quell'indirizzo in EG Vault > Impostazioni > Collaudo > "Indirizzo dell'app per telefono"
-
+Carica TUTTI questi file nel repository eg-vault-collaudo su GitHub (Add file > Upload files > Commit changes),
+sopra quelli vecchi. Poi sui telefoni chiudi l'app del tutto e riaprila.
 Nei file NON ci sono dati né chiavi: arrivano al telefono solo con il QR del PC.
-Per aggiornare l'app in futuro basta ricaricare i file nuovi nello stesso repository.
