@@ -1,0 +1,9 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyB7UM8zB8sDD8pMzTO4-twvKfOU1AzVZ-Q",
+  authDomain: "eg-vault-collaudo.firebaseapp.com",
+  projectId: "eg-vault-collaudo",
+  storageBucket: "eg-vault-collaudo.firebasestorage.app",
+  messagingSenderId: "179299403337",
+  appId: "1:179299403337:web:7558a371cfbd05ce4ee198",
+  measurementId: "G-YRQ8FZNR98"
+};
